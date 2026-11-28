@@ -78,17 +78,27 @@ creature with the rounded furry hood, pale cream face, two small
 black dot eyes, small simple smile, and soft pink blush cheeks —
 no tail, no robot, no metal, no visor, no antenna. The Muse AI
 avatar has no tail, and this tail removal fix checked every
-image on the site at full size: all 44 redone post covers and all
-19 spot illustrations were visually audited, with spot checks of
-the brand, App tab, Wiki, workflow, and server-icon sets. Four
-images still had a visible tail, tail nub, or tail pom-pom
-behind the creature — the c3-one-roof post cover, the Workflows
-build illustration, the Workflows community illustration, and
-the far-right creature in the Community hero — and each one was
-edited in place with the tail erased and the scene filled in
-seamlessly, verified tail-free at full size, and saved over the
-same file at the same dimensions, so every tab now shows the
-avatar with no tail. The old starter
+image on the site: all 44 redone post covers and all 19 spot
+illustrations were visually audited at full size plus zoomed
+crops by independent worker audits, and the brand (14), App tab
+(11), Wiki, workflow, and server-icon sets are all clean. 14
+images in total had a visible tail, tail nub, or tail pom-pom
+behind the creature, and every one was fixed in place — the
+tail erased and the scene filled in seamlessly, verified
+tail-free, and saved over the same file at the same dimensions,
+so every tab now shows the avatar with no tail. The 4 first
+fixes: the c3-one-roof post cover, the Workflows build
+illustration, the Workflows community illustration, and the
+far-right creature in the Community hero. The 9 second-round
+fixes: the c3-seedling, c3-walmart-cart, c3-watch,
+c3-integration, and c3-mailbox post covers, and the
+spot-filter-topics, spot-news-hero, spot-thanks-agent, and
+spot-filter-subjects illustrations. The 1 final fix: the
+far-left creature in the Community hero — a small pointed
+fluffy tuft at the far left edge at hip height, erased and
+filled seamlessly, its tan patches kept and the other three
+creatures in that image unchanged. All 44 c3 covers are clean
+and all 19 spot illustrations are clean. The old starter
 covers and the paper-craft story set are no longer assigned to any
 post. This static copy assigns the exact same 44 covers by post
 slug, so Pages shows the same distinct images as the Space, and a
