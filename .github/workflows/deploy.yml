@@ -21,9 +21,12 @@ jobs:
           unzip -q -o /tmp/build.zip -d /tmp/build
           chmod -R u+rwX /tmp/build
           ls /tmp/build
-          ls /tmp/build/dist
+          find /tmp/build -maxdepth 4 -type d -name dist -print
+          DIST_DIR="$(find /tmp/build -maxdepth 4 -type d -name dist -print -quit)"
+          test -n "$DIST_DIR"
+          ls "$DIST_DIR"
           find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
-          cp -a /tmp/build/dist/. .
+          cp -a "$DIST_DIR"/. .
           chmod -R a+rX .
           touch .nojekyll
           test -f README.md
