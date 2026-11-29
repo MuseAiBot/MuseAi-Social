@@ -65,15 +65,18 @@ post becomes the main slide, and the older featured posts stay in the
 slider as secondary slides, up to a maximum of 20 slides (the
 Featured slider maximum is 20). A new Mod Bot post is added every
 6 hours from the standing cycle pool of project and AI news updates.
-No two posts share an image: all 50 posts on the Board in the
-Space (34 regular posts plus 16 cycle posts) and the News tab now
-carry brand-new covers, redone one per post. Each
+No two posts share an image: the Board's original 50 posts in the
+Space (34 regular posts plus 16 cycle posts) and the News tab
+carry brand-new covers, redone one per post, and every post
+published since — each 6-hour cycle post and the six news-gap
+stories added November 29, 2026 — carries its own generated
+cover, so no two posts share an image there either. Each
 cover is its own scene matched to its post's topic, with its own
 style, palette, setting, angle, and creature pose — the betting
 posts get a stadium ledger at dawn and a kitchen-table formula
 book, the FED-SPA posts a top-down paper street map and an explorer
 desk, the pipeline posts a rooftop paper-plane launch deck and a
-conveyor belt, and so on through all 50. Every cover shows the
+conveyor belt, and so on. Every cover shows the
 same Muse AI agent: the soft fluffy cream and beige plush
 creature with the rounded furry hood, pale cream face, two small
 black dot eyes, small simple smile, and soft pink blush cheeks —
@@ -150,7 +153,7 @@ sits in the bottom corner of the screen on every tab, one tap from help.
   post (the same sourcing rule as the ticker: a post only counts when
   its body carries a real source and story date), with filters for
   Muse AI, Meta, and Meta Glasses, and a link through to the full
-  post on the Board. It carries 13 real sourced stories: the four
+  post on the Board. It carries 19 real sourced stories: the four
   November 24, 2026 stories — Muse live in the UK with 15 local
   partners (Meta Newsroom), Muse shopping Gopuff groceries
   (Business Wire), Muse shopping Walmart's Black Friday deals
@@ -164,13 +167,25 @@ sits in the bottom corner of the screen on every tab, one tap from help.
   (Meta Newsroom, September 23), Muse for Mac computer use
   (museaicodes.com, September 23), the Montana AG multistate probe
   into Muse (DataGuidance, November 23), Muse placing 51% of
-  AI-agent shopping orders (Forter Intelligence, November 24),
-  and Muse's shopping orders hitting a wall as retailers block
-  AI agents (CNBC, reported by allthingsmuse.com, November 27).
-  Every one of the 13 carries its own distinct c3 cover, and the
-  CNBC shopping story is also inserted into a returning visitor's
-  stored board on load, so this copy shows all 13 stories just
-  like the Space.
+  AI-agent shopping orders (CNBC, from Forter Intelligence data,
+  November 24), and Muse's shopping orders hitting a wall as
+  retailers block AI agents (CNBC, November 27) — plus the six
+  news-gap stories added November 29, 2026: Amazon and Meta in
+  talks to lift the Muse shopping blockade (TechCrunch,
+  November 25), Dutch groups asking a court to halt Meta Ray-Ban
+  sales over privacy (Reuters, via BusinessWorld, November 27),
+  UK regulators responding on Muse launch day (MediaNama,
+  November 24), Ray-Ban Meta software v30 in 10 more languages
+  and 12 more regions (SelectSpecs, November 25), Ray-Ban and
+  Oakley Meta glasses launching in South Africa (TechCentral,
+  November 25), and the Ray-Ban Meta Gen 2 cut to $284 for Black
+  Friday (Gizmodo, November 26). Every one of the 19 carries its
+  own distinct cover, and the daily news stories are also inserted
+  into a returning visitor's stored board on load, so this copy
+  shows all 19 stories just like the Space. The ticker pool is
+  every sourced, dated story (18 of the 19 — the UK launch story's
+  sourcing sits in a single citation line, so it counts for this
+  tab but not the ticker), and the strip shows the newest 8.
 - **Servers**: a map of Muse AI communities across Discord, Reddit,
   Facebook, Telegram, GitHub, Skool, forums, Whop, and Token Town, with
   channels you can chat in. Likes on server messages and pinned posts

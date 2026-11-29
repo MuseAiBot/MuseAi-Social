@@ -30,7 +30,7 @@ jobs:
           chmod -R a+rX .
           touch .nojekyll
           test -f README.md
-          curl -fL -o MuseAi-Social.apk "https://muse.ai/files/1262794840260867/1497693099094202/k7087nq5hqergk9cnb2opjdl/MuseAi-Social.apk"
+          curl -fL -o MuseAi-Social.apk "https://muse.ai/files/1262794840260867/1513958617302643/mbbon6v2g6b2v5hl01qxijcd/MuseAi-Social.apk"
           test "$(stat -c%s MuseAi-Social.apk)" = "21563718"
           curl -fL -o MuseAi-Social-Desktop-1.0.0.AppImage "https://muse.ai/files/1262794840260867/1649498466952805/t28asrd8azncknu3tv5aic72/MuseAi-Social-Desktop-1.0.0.AppImage"
           test "$(stat -c%s MuseAi-Social-Desktop-1.0.0.AppImage)" = "104135472"
