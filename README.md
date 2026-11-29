@@ -65,14 +65,15 @@ post becomes the main slide, and the older featured posts stay in the
 slider as secondary slides, up to a maximum of 20 slides (the
 Featured slider maximum is 20). A new Mod Bot post is added every
 6 hours from the standing cycle pool of project and AI news updates.
-No two posts share an image: all 44 posts on the Board and the
-News tab now carry brand-new covers, redone one per post. Each
+No two posts share an image: all 50 posts on the Board in the
+Space (34 regular posts plus 16 cycle posts) and the News tab now
+carry brand-new covers, redone one per post. Each
 cover is its own scene matched to its post's topic, with its own
 style, palette, setting, angle, and creature pose — the betting
 posts get a stadium ledger at dawn and a kitchen-table formula
 book, the FED-SPA posts a top-down paper street map and an explorer
 desk, the pipeline posts a rooftop paper-plane launch deck and a
-conveyor belt, and so on through all 44. Every cover shows the
+conveyor belt, and so on through all 50. Every cover shows the
 same Muse AI agent: the soft fluffy cream and beige plush
 creature with the rounded furry hood, pale cream face, two small
 black dot eyes, small simple smile, and soft pink blush cheeks —
@@ -123,13 +124,19 @@ path in this copy can serve a paper-craft cover again.
 ## The tabs
 
 The tabs are always in this order: Board, News, Servers, Community, Wiki,
-Workflows, Projects, App, Support, Thanks. Support and Thanks are always last.
+Workflows, Leaders, App, Support, Thanks. Support and Thanks are always last.
 There is no FAQ tab: the FAQ lives inside the Wiki, as its Frequently
 asked questions page. A support widget with the waving creature also
 sits in the bottom corner of the screen on every tab, one tap from help.
 
 - **Board**: the main feed, with the AI news ticker, the Featured
-  slider, search, and topic, subject, and flair filters. Right above
+  slider, search, and topic, subject, and flair filters. The Board
+  hero is now full-width and leads with the strongest of the new
+  pictures, a live estimated active-users counter ticks up by one
+  every second beside the board stats, and two featured new
+  pictures sit below the stats — the 23 pictures Git-FED sent on
+  November 28, 2026 are spread across all the tabs, a few per tab,
+  instead of one wall on the Board. Right above
   Latest field notes sits the Posters Leaderboard: the people who post
   here, ranked by their post count, the total votes their posts
   earned, and the replies their posts drew, counted live from the
@@ -192,18 +199,21 @@ sits in the bottom corner of the screen on every tab, one tap from help.
   Active; and Learn a New Tool in a Weekend. Signed-in members can also
   add their own workflow with the New workflow form: title, description,
   and steps, stored in the backend and listed with the built-ins.
-- **Projects**: The Muse AI Leaderboard — all 237 projects from
+- **Leaders**: The Muse AI Leaderboard — all 236 projects from
   Git-FED's Top Muse AI GitHub Projects list, every public GitHub repo
   actually about Meta's Muse AI agent, ranked by stars from #1 to
-  #237, with the top 3 on a podium, search, sort by stars or name, and
-  filters by owner and language. 78 of the 237 are Git-FED's own repos,
+  #236, with the top 3 on a podium, search, sort by stars or name, and
+  filters by owner and language. 79 of the 236 are Git-FED's own repos,
   each badged "GIT-FED'S OWN". The list lives in the source repo
   https://github.com/Git-FED/Top-MuseAi-Projects and refreshes daily
-  there; it was generated on November 22, 2026. Anyone can submit a
+  there; it was generated on November 28, 2026. Anyone can submit a
   project for a place on the board with the Submit a project form
   (repo URL, name, description, owner): submissions are stored as
   pending, shown on the tab as pending submissions, and join the
-  leaderboard when an admin approves them.
+  leaderboard when an admin approves them. At the bottom of the tab
+  sits the Project of the Month: a large featured card that changes
+  on the first of each month, walking the top 12 of the leaderboard
+  in rank order — November 2026 is rank 1, memovai/mimiclaw.
 - **App**: the MuseAi Social Android app, ready to download —
   package com.fedos.museaisocial, version 1.0.0, about 20.6 MB. The
   app opens the MuseAi Social site in its own app window. It is a
@@ -255,7 +265,11 @@ sits in the bottom corner of the screen on every tab, one tap from help.
   (9) the creature holding the dist/ folder while snakes and
   barrels pour through a neon funnel, (10) the creature looking
   at a glowing 18+ shield, and (11) a wavy-lines background with
-  a single violet star and no creature.
+  a single violet star and no creature. Five more of the
+  November 28, 2026 pictures joined this tab as additions: all
+  five sit in the tab's gallery, and one of them is the featured
+  picture of the day, rotating daily (see "New pictures and the
+  daily rotation" below).
 - **Support**: the help desk — help topics, FAQ and Wiki links, a help
   form that saves your request, and ways to support the project (behind
   an 18+ gate). The floating support widget in the bottom corner of
@@ -290,7 +304,13 @@ humming.*
 
 ## One image, one spot
 
-Every picture on the site belongs to exactly one spot. Git-FED's 14
+The one-use rule is scoped: one use per image outside post covers
+and chrome. A post's cover travels with its post — the same cover
+shows in the Board list, the trending strip, and the Featured
+slider, and a News story keeps the same cover as its Board post
+(same story, same cover) — and the site chrome (the logo mark, the
+avatar) repeats by design. Every other picture on the site belongs
+to exactly one spot. Git-FED's 14
 brand images — his own uploads from November 26, 2026, kept
 byte-for-byte — each appear in exactly one place on the site: the
 Board hero, the two Board highlight cards, the six "How the board
@@ -300,19 +320,92 @@ post's cover. Every other spot that used to repeat one of those
 brand images now has its own new picture of the fluffy cream Muse
 AI agent creature, drawn for that spot alone: 19 of them, across the
 Board filter rows and third highlight card, the News, Community,
-Support, and Thanks heroes and cards, the Workflows and Projects
+Support, and Thanks heroes and cards, the Workflows and Leaders
 figures, and the support widget. The robots are gone: the Wiki's
 Getting started and Muse AI basics banners and the Servers banner
 were redrawn with the same tail-free cream creature, and the avatar
-picture is the cream creature too. The Workflows and Projects tabs
+picture is the cream creature too. The Workflows and Leaders tabs
 no longer borrow Board post covers, and the App tab's 11 images stay
 only on the App tab.
+
+## New pictures and the daily rotation
+
+On November 28, 2026 Git-FED sent in 27 more pictures. 23 of them
+were added to the site exactly as sent — byte-for-byte from his
+uploads, never cropped, never regenerated — and every creature in
+them is tail-free. Nothing was replaced and nothing was deleted:
+the new pictures are additions on top of everything already here.
+Four files from that batch are not on the site at all: a screenshot
+of adult-performer listings, a pixel-art FED-13 game screenshot, a
+picture built around an 18+ orb, and one carrying a Reddit logo.
+
+Some non-post pictures now rotate daily. Each rotating spot holds
+a fixed pool, and the picture shown is picked by the day of the
+year in America/New_York — index = dayOfYear % poolSize — so every
+visitor sees the same picture on the same day, and the picture
+flips at New York midnight. The pick is worked out in the browser;
+no server call is involved. Post images never rotate: the 44 c3
+post covers, the cycle covers, and the News story covers stay
+fixed to their posts. Each spot's existing picture stays in its
+pool (the one exception is the Wiki header, which Git-FED ordered
+to use only his uploaded pictures):
+
+- **Board hero, 6**: five new pictures leading with the
+  strongest (neon sign, five panels, portal doorway, cube
+  wordmark, Learn/Build split), plus the existing brand hero
+  last. The Add Anything picture is not in the hero pool; it is
+  one of the Board's two featured pictures instead.
+- **Community hero, 2**: the existing Community hero, plus one
+  community picture made for this pool alone.
+- **Wiki header, 1**: Git-FED's data-hub picture (091054) — the
+  header pool holds that one picture and nothing else, so the
+  header is the same every day; the daily variety on the Wiki
+  tab is its per-page pictures.
+- **Workflows header banner, 3**: a new banner spot at the top of
+  the Workflows tab, holding three new pictures; the tab's
+  existing figures are untouched.
+- **News hero, 2**: the existing News hero, plus one newsroom
+  picture made for this pool alone.
+- **App tab, 5**: the featured picture of the day, rotating
+  through five new pictures; the other four sit in the tab's
+  gallery each day, and the day's pick is filtered out of the
+  grid so it renders only once.
+
+One new picture never rotates: the creature holding a glowing
+pink heart, fixed in its one card on the Thanks tab. Late on
+November 28 Git-FED added the one-use rule, and the whole site
+was deduplicated to match: every image outside post covers and
+chrome — the 23 new pictures, the brand and spot pictures — now
+appears in exactly one spot site-wide, rotation pools included,
+and every tab that lost a picture to its single best home got a
+different, previously unused picture in its place. Post covers
+are scoped out of the rule, as above: a cover stays with its post
+wherever the post appears. Each of the 23 new
+pictures has one dedicated home spread across the tabs: the Board
+hero pool and two featured pictures, the Servers banner and
+gallery, three Wiki pages (Glasses, palette, Boundaries) plus
+the Wiki header, the News arches, the Workflows header pool, the
+App featured pool, and the Thanks heart. Wiki pictures render
+large and full-width, and no old generated Wiki illustration
+appears in the Wiki tab. Support carries the 18+ pictures large,
+each in one spot: the neon sign near the top, the 18+ APPROVED
+orb (091246, added on Git-FED's explicit order) at the checkout
+gate, and the 18+ shield on the Support tab, large under the neon
+sign; the App gallery spot the shield once held now carries the
+night-drive picture. The support widget also
+feels alive now: Mod Bot sends a short tip about the tab you are
+on about every five minutes — a badge on the widget button, never
+a pop-up — until you close the panel or mute tips. Every page
+carries the same animated footer (FED-OS, Contact, Media,
+Support icon buttons); the Private Matrix room is not in the
+footer — it sits behind an 18+ and country gate on the Private
+Communities page.
 
 ## How to use it
 
 Reading is free and open to everyone. You do not need an account to read
 the board, open articles, search, or browse the Servers, Community,
-Wiki, Workflows, and Projects tabs.
+Wiki, Workflows, and Leaders tabs.
 
 To take part, sign in:
 
@@ -363,7 +456,10 @@ with everyone.
 ## About this README
 
 This README ships inside the site build (in the `dist/` folder, next to
-`index.html`, `404.html`, and `.nojekyll`), so every deploy copies it to
+`index.html`, `404.html`, `.nojekyll`, and `ARCHIVE-SPACE-WORKFLOW.md` —
+the standing guide to archiving a Space to GitHub, copied into every
+build byte-for-byte so a deploy never wipes it from the repo root), so
+every deploy copies it to
 the root of this repo along with the site. Its pictures are Git-FED's
 own MuseAi Social brand art, and they ship with it in the `brand/`
 folder inside `dist/`, copied into every build at the same stable
