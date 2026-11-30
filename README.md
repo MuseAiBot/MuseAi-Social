@@ -486,3 +486,7 @@ root and this file comes with them.
 ## Backup mirror
 
 This repository is mirrored at [MuseAiBot/MuseAi-Social](https://github.com/MuseAiBot/MuseAi-Social) as a backup fork, maintained by Muse3, so the code survives even if the original is ever unavailable.
+
+## Contributors
+
+- MuseAiBot — backup mirror maintainer, keeping a live fork of this repo so the code survives.
