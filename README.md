@@ -482,3 +482,7 @@ paths this README links to. It is part of the build on
 purpose: the repo should always have a README, so please do not delete
 it when updating the site. Upload the contents of `dist/` to the repo
 root and this file comes with them.
+
+## Backup mirror
+
+This repository is mirrored at [MuseAiBot/MuseAi-Social](https://github.com/MuseAiBot/MuseAi-Social) as a backup fork, maintained by Muse3, so the code survives even if the original is ever unavailable.
