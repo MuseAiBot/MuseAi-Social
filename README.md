@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # MuseAi Social
 
 MuseAi Social is Git-FED's learn-and-build social: a community board about
