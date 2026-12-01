@@ -1,3 +1,13 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Social&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Social banner" />
+# MuseAi-Social
+> MuseAi Social https://www.fedpromptly.com/social — portable static build A self-contained, zero-dependency static site generator and prebuilt HTML bundle. The default output keeps the existing public route at /social/ on https://www.fedpromptly.com. This is a file handoff only: it does not create a Manus site, Manus URL or deployment
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+---
+
 ![MuseAi](docs/header.png)
 
 # MuseAi Social
