@@ -6,6 +6,15 @@
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
 ![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 </div>
+
+## Live site and real backend — updated Dec 2, 2026
+
+- **Live site: https://museai-social.pages.dev** — Cloudflare Pages, Space v114, deployment d26463e7. This is the live MuseAi Social site. A post made here, in the Muse Space, or in the APK shows in the shared backend and is visible everywhere.
+- **Real shared backend: https://museai-social-api.fedos.workers.dev** — Cloudflare Worker `museai-social-api`, KV namespace `museai-social-backend`. Posts, replies, and votes are stored server-side and shared across the Space, the Pages site, and the APK. This replaced the old setup where the static copy saved posts only in each visitor's own browser.
+- **Muse Space: v114** — the Space in Muse is wired to the same Worker backend.
+- **Android APK: version 1.0.2** — package `com.fedos.museaisocial`, opens https://museai-social.pages.dev. No rebuild is needed when the site updates; the APK loads the live Pages site.
+- **GitHub Pages is dead — do not use it.** https://git-fed.github.io/MuseAi-Social/ returns 404 Site not found (GitHub flag, ticket #5081092). No GitHub Pages URL is used anymore. All APKs and web apps are Cloudflare Workers or Pages only, never GitLab or GitHub Pages.
+
 ---
 
 ![MuseAi](docs/header.png)
@@ -242,8 +251,9 @@ sits in the bottom corner of the screen on every tab, one tap from help.
   on the first of each month, walking the top 12 of the leaderboard
   in rank order — November 2026 is rank 1, memovai/mimiclaw.
 - **App**: the MuseAi Social Android app, ready to download —
-  package com.fedos.museaisocial, version 1.0.0, about 20.6 MB. The
-  app opens the MuseAi Social site in its own app window. It is a
+  package com.fedos.museaisocial, version 1.0.2, about 20.6 MB. The
+  app opens the live MuseAi Social site at https://museai-social.pages.dev
+  in its own app window. It is a
   debug-signed sideload build, so the tab explains that Android may
   ask to allow installs from unknown sources and walks through the
   install steps. Below the Android section sits the Desktop section,
