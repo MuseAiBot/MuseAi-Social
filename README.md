@@ -7,11 +7,15 @@
 ![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 </div>
 
-## Live site and real backend — updated Dec 2, 2026
+## Live site and real backend — updated Dec 3, 2026
 
-- **Live site: https://museai-social.pages.dev** — Cloudflare Pages, Space v114, deployment d26463e7. This is the live MuseAi Social site. A post made here, in the Muse Space, or in the APK shows in the shared backend and is visible everywhere.
-- **Real shared backend: https://museai-social-api.fedos.workers.dev** — Cloudflare Worker `museai-social-api`, KV namespace `museai-social-backend`. Posts, replies, and votes are stored server-side and shared across the Space, the Pages site, and the APK. This replaced the old setup where the static copy saved posts only in each visitor's own browser.
-- **Muse Space: v114** — the Space in Muse is wired to the same Worker backend.
+- **Live site: https://museai-social.pages.dev** — Cloudflare Pages, Space v117 (Pages v117; deployment id to be confirmed by the Pages redeploy). This is the live MuseAi Social site. A post made here, in the Muse Space, or in the APK shows in the shared backend and is visible everywhere.
+- **Space v117 live Dec 3, 2026** — UI upgrade + effects. 6 home tabs: Board, News, Discover, Explore, Learn, Help, with dropdown sub-tabs and the Post here label. No new tabs.
+- **Real shared backend: https://museai-social-api.fedos.workers.dev** — Cloudflare Worker `museai-social-api`, KV namespace `museai-social-backend`. Posts, replies, and votes are stored server-side and shared across the Space, the Pages site, and the APK. This replaced the old setup where the static copy saved posts only in each visitor's own browser. Real delete endpoints: `POST /api/posts/delete` and `POST /api/comments/delete`.
+- **Admin account fixed Dec 3, 2026** — admin id `d30dca76-076a-4184-91e6-ea6653b02c40`, email `hungbbcllc@gmail.com` on file. One account, not two.
+- **New post Dec 3, 2026** — "Building an open-source ecosystem for browser-native AI tools" (`building-an-open-source-ecosystem-for-browser-native-ai-tools`), by admin, live at the top of the feed.
+- **Old test posts deleted Dec 3, 2026** — `real-backend-test-dec-2-admin`, `backend-test-post-dec-2`, `backend-wiring-probe-dec-2`, `backend-wiring-probe-2-flags`, `space-path-test-shared-backend-dec-2`.
+- **Muse Space: v117** — the Space in Muse is wired to the same Worker backend.
 - **Android APK: version 1.0.2** — package `com.fedos.museaisocial`, opens https://museai-social.pages.dev. No rebuild is needed when the site updates; the APK loads the live Pages site.
 - **GitHub Pages is dead — do not use it.** https://git-fed.github.io/MuseAi-Social/ returns 404 Site not found (GitHub flag, ticket #5081092). No GitHub Pages URL is used anymore. All APKs and web apps are Cloudflare Workers or Pages only, never GitLab or GitHub Pages.
 
