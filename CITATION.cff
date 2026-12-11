@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Social
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "MuseAi Social — live at https://museai-social.pages.dev (Cloudflare Pages, Space v118) with a real shared backend: Cloudflare Worker https://museai-social-api.fedos.workers.dev. APK 1.0.2. GitHub Page"
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Social"
+url: "https://museaibot.github.io/MuseAi-Social/"
+license: MIT
+keywords:
+  - social
+  - muse-ai
+  - museaibot
